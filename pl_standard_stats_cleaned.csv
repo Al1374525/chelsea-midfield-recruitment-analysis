@@ -1,0 +1,201 @@
+player,season,age,nationality,team,competition,matches_played,minutes,nineties,starts,substitute_appearances,unused_substitute,goals,assists,goals_assists,non_penalty_goals,penalty_goals,penalty_attempts,penalties_missed,position,player_id,made_appearance
+Martín Zubimendi,2025-2026,26,ESP,Arsenal,Premier League,38,2992.0,33.2,34,4,0,5.0,1.0,6.0,5.0,0.0,0.0,0.0,MF,3ee0dd59,True
+Joshua Zirkzee,2025-2026,24,NED,Manchester Utd,Premier League,24,626.0,7.0,5,19,12,2.0,1.0,3.0,2.0,0.0,0.0,0.0,FWMF,028e70b9,True
+Oleksandr Zinchenko,2025-2026,28,UKR,Nottingham,Premier League,5,353.0,3.9,4,1,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,51cf8561,True
+Leny Yoro,2025-2026,19,FRA,Manchester Utd,Premier League,32,1740.0,19.3,18,14,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,6763f716,True
+Ryan Yates,2025-2026,27,ENG,Nottingham,Premier League,22,617.0,6.9,2,20,10,0.0,2.0,2.0,0.0,0.0,0.0,0.0,MF,c1fe2a48,True
+Yehor Yarmoliuk,2025-2026,21,UKR,Brentford,Premier League,37,2659.0,29.5,30,7,0,1.0,2.0,3.0,1.0,0.0,0.0,0.0,MF,907a5d7c,True
+Granit Xhaka,2025-2026,32,SUI,Sunderland,Premier League,34,2904.0,32.3,32,2,0,1.0,6.0,7.0,1.0,0.0,0.0,0.0,MF,e61b8aee,True
+Will Wright,2025-2026,,,Liverpool,Premier League,0,0.0,0.0,0,0,4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FW,bfa847c8,False
+James Wright,2025-2026,20,ENG,Aston Villa,Premier League,0,0.0,0.0,0,0,8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,9417a430,False
+Joe Worrall,2025-2026,28,ENG,Burnley,Premier League,11,500.0,5.6,5,6,13,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,a5212312,True
+Freddie Woodman,2025-2026,28,ENG,Liverpool,Premier League,3,213.0,2.4,2,1,16,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,19e50035,True
+Chris Wood,2025-2026,33,NZL,Nottingham,Premier League,15,901.0,10.0,11,4,0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,FW,4e9a0555,True
+Nick Woltemade,2025-2026,23,GER,Newcastle,Premier League,33,1902.0,21.1,24,9,1,8.0,3.0,11.0,7.0,1.0,1.0,0.0,FWMF,7ca196eb,True
+Yoane Wissa,2025-2026,28,COD,Newcastle,Premier League,19,531.0,5.9,4,15,4,1.0,1.0,2.0,1.0,0.0,0.0,0.0,FW,2500cef9,True
+Florian Wirtz,2025-2026,22,GER,Liverpool,Premier League,33,2378.0,26.4,27,6,0,5.0,3.0,8.0,5.0,0.0,0.0,0.0,MF,e7fcf289,True
+Ben Winterburn,2025-2026,20,ENG,Bournemouth,Premier League,1,7.0,0.1,0,1,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,ba31eee2,True
+James Wilson,2025-2026,18,SCO,Tottenham,Premier League,0,0.0,0.0,0,0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FW,e9cd8e92,False
+Harry Wilson,2025-2026,28,WAL,Fulham,Premier League,36,2673.0,29.7,32,4,0,10.0,7.0,17.0,10.0,0.0,0.0,0.0,MF,c6dc9ecd,True
+Callum Wilson,2025-2026,33,ENG,West Ham,Premier League,32,1251.0,13.9,11,21,5,7.0,1.0,8.0,7.0,0.0,0.0,0.0,FW,c596fcb0,True
+Joe Willock,2025-2026,25,ENG,Newcastle,Premier League,24,983.0,10.9,10,14,13,0.0,2.0,2.0,0.0,0.0,0.0,0.0,MF,a3b03921,True
+Estêvão Willian,2025-2026,18,BRA,Chelsea,Premier League,22,848.0,9.4,12,10,3,2.0,2.0,4.0,2.0,0.0,0.0,0.0,MF,2eda11b1,True
+Neco Williams,2025-2026,24,WAL,Nottingham,Premier League,37,3204.0,35.6,36,1,0,2.0,3.0,5.0,2.0,0.0,0.0,0.0,DF,dd323728,True
+Luca Williams Barnett,2025-2026,16,ENG,Tottenham,Premier League,0,0.0,0.0,0,0,6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FW,d2fe0b0b,False
+Mats Wieffer,2025-2026,25,NED,Brighton,Premier League,26,1903.0,21.1,23,3,0,2.0,3.0,5.0,2.0,0.0,0.0,0.0,DF,4876c9ab,True
+Jack Whittaker,2025-2026,18,ENG,Sunderland,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,33ea39be,False
+Archie Whitehall,2025-2026,19,ENG,Nottingham,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,b7ceda3e,False
+Ben White,2025-2026,27,ENG,Arsenal,Premier League,12,702.0,7.8,9,3,17,0.0,1.0,1.0,0.0,0.0,0.0,0.0,DF,35e413f1,True
+Adam Wharton,2025-2026,21,ENG,Crystal Palace,Premier League,34,2552.0,28.4,29,5,0,1.0,5.0,6.0,1.0,0.0,0.0,0.0,MF,4b542852,True
+Reece Welch,2025-2026,21,ENG,Everton,Premier League,0,0.0,0.0,0,0,8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,a182122b,False
+Danny Welbeck,2025-2026,34,ENG,Brighton,Premier League,37,2258.0,25.1,26,11,0,13.0,1.0,14.0,12.0,1.0,3.0,2.0,FW,ce5143da,True
+Max Weiß,2025-2026,21,GER,Burnley,Premier League,3,270.0,3.0,3,0,35,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,882228c2,True
+Tom Watson,2025-2026,19,ENG,Brighton,Premier League,6,62.0,0.7,0,6,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,9886c32e,True
+Ollie Watkins,2025-2026,29,ENG,Aston Villa,Premier League,37,2839.0,31.5,33,4,0,16.0,3.0,19.0,16.0,0.0,0.0,0.0,FW,aed3a70f,True
+James Ward-Prowse,2025-2026,30,ENG,2 Teams,Premier League,18,1097.0,12.2,12,6,2,0.0,1.0,1.0,0.0,0.0,0.0,0.0,MF,3515d404,True
+Aaron Wan-Bissaka,2025-2026,27,COD,West Ham,Premier League,25,2081.0,23.1,23,2,5,0.0,2.0,2.0,0.0,0.0,0.0,0.0,DFMF,9e525177,True
+Kyle Walker-Peters,2025-2026,28,ENG,West Ham,Premier League,23,1383.0,15.4,15,8,15,1.0,0.0,1.0,1.0,0.0,0.0,0.0,DF,984a5a64,True
+Kyle Walker,2025-2026,35,ENG,Burnley,Premier League,36,3096.0,34.4,35,1,1,0.0,2.0,2.0,0.0,0.0,0.0,0.0,DFMF,86dd77d1,True
+Luka Vušković,2025-2026,18,CRO,Tottenham,Premier League,0,0.0,0.0,0,0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,fd6bdbce,False
+Guglielmo Vicario,2025-2026,28,ITA,Tottenham,Premier League,31,2790.0,31.0,31,0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,77d6fd4d,True
+Bart Verbruggen,2025-2026,22,NED,Brighton,Premier League,38,3420.0,38.0,38,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,cf134113,True
+Micky van de Ven,2025-2026,24,NED,Tottenham,Premier League,35,3041.0,33.8,35,0,1,4.0,1.0,5.0,4.0,0.0,0.0,0.0,DF,8fe2a392,True
+Joël Veltman,2025-2026,33,NED,Brighton,Premier League,24,1058.0,11.8,9,15,9,1.0,0.0,1.0,1.0,0.0,0.0,0.0,DF,dad4b285,True
+Virgil van Dijk,2025-2026,34,NED,Liverpool,Premier League,38,3420.0,38.0,38,0,0,6.0,0.0,6.0,6.0,0.0,0.0,0.0,DF,e06683ca,True
+Hákon Valdimarsson,2025-2026,23,ISL,Brentford,Premier League,1,90.0,1.0,1,0,37,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,57a34cf4,True
+Enes Ünal,2025-2026,28,TUR,Bournemouth,Premier League,23,232.0,2.6,0,23,4,1.0,0.0,1.0,1.0,0.0,0.0,0.0,FW,f8eca1b6,True
+Lesley Ugochukwu,2025-2026,21,FRA,Burnley,Premier League,35,2336.0,26.0,27,8,2,3.0,1.0,4.0,3.0,0.0,0.0,0.0,MF,1df4a109,True
+Manuel Ugarte,2025-2026,24,URU,Manchester Utd,Premier League,22,887.0,9.9,8,14,15,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,c9817014,True
+Destiny Udogie,2025-2026,22,ITA,Tottenham,Premier League,20,1338.0,14.9,14,6,1,0.0,1.0,1.0,0.0,0.0,0.0,0.0,DFMF,7cd520e8,True
+Christantus Uche,2025-2026,22,NGA,Crystal Palace,Premier League,14,173.0,1.9,0,14,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FW,87941696,True
+Stefanos Tzimas,2025-2026,19,GRE,Brighton,Premier League,9,139.0,1.5,1,8,2,1.0,1.0,2.0,1.0,0.0,0.0,0.0,FW,a497130f,True
+Harry Tyrer,2025-2026,23,ENG,Everton,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,af49fb14,False
+Timur Tuterov,2025-2026,20,UKR,Sunderland,Premier League,0,0.0,0.0,0,0,4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,7ba5d93b,False
+Axel Tuanzebe,2025-2026,27,COD,Burnley,Premier League,14,1201.0,13.3,14,0,0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,DF,2baec6ce,True
+Adrien Truffert,2025-2026,23,FRA,Bournemouth,Premier League,38,3379.0,37.5,38,0,0,1.0,5.0,6.0,1.0,0.0,0.0,0.0,DF,5d0e0a1f,True
+Leandro Trossard,2025-2026,30,BEL,Arsenal,Premier League,31,2000.0,22.2,21,10,3,6.0,6.0,12.0,6.0,0.0,0.0,0.0,FWMF,38ceb24a,True
+Kieran Trippier,2025-2026,34,ENG,Newcastle,Premier League,21,1586.0,17.6,18,3,8,0.0,1.0,1.0,0.0,0.0,0.0,0.0,DF,21512407,True
+Mike Trésor,2025-2026,26,BEL,Burnley,Premier League,6,43.0,0.5,0,6,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FWMF,b2a81fc6,True
+Mark Travers,2025-2026,26,IRL,Everton,Premier League,0,0.0,0.0,0,0,37,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,fe558029,False
+Bertrand Traoré,2025-2026,29,BFA,Sunderland,Premier League,12,632.0,7.0,9,3,4,1.0,0.0,1.0,1.0,0.0,0.0,0.0,MFFW,c47541e0,True
+Adama Traoré,2025-2026,29,ESP,2 Teams,Premier League,24,395.0,4.4,1,23,9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FWMF,9a28eba4,True
+James Trafford,2025-2026,22,ENG,Manchester City,Premier League,4,360.0,4.0,4,0,34,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,259fea27,True
+Alex Tóth,2025-2026,19,HUN,Bournemouth,Premier League,9,140.0,1.6,2,7,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,5e18c6f4,True
+Pau Torres,2025-2026,28,ESP,Aston Villa,Premier League,21,1676.0,18.6,18,3,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,532e1e4f,True
+Sandro Tonali,2025-2026,25,ITA,Newcastle,Premier League,35,2534.0,28.2,31,4,0,0.0,2.0,2.0,0.0,0.0,0.0,0.0,MF,0db169ae,True
+Jean-Clair Todibo,2025-2026,25,FRA,West Ham,Premier League,23,1814.0,20.2,22,1,7,0.0,1.0,1.0,0.0,0.0,0.0,0.0,DF,88f130ed,True
+Jurriën Timber,2025-2026,24,NED,Arsenal,Premier League,30,2454.0,27.3,28,2,0,3.0,5.0,8.0,3.0,0.0,0.0,0.0,DF,41034650,True
+Youri Tielemans,2025-2026,28,BEL,Aston Villa,Premier League,25,1862.0,20.7,21,4,0,0.0,4.0,4.0,0.0,0.0,0.0,0.0,MF,56f7a928,True
+Jim Thwaites,2025-2026,17,ENG,Manchester Utd,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,1b212310,False
+Malick Thiaw,2025-2026,23,GER,Newcastle,Premier League,35,2965.0,32.9,33,2,3,4.0,0.0,4.0,4.0,0.0,0.0,0.0,DF,ff5ea0bf,True
+Igor Thiago,2025-2026,24,BRA,Brentford,Premier League,38,3282.0,36.5,37,1,0,22.0,1.0,23.0,14.0,8.0,9.0,1.0,FW,dc45ac24,True
+Kenny Tete,2025-2026,29,NED,Fulham,Premier League,22,1791.0,19.9,21,1,6,1.0,0.0,1.0,1.0,0.0,0.0,0.0,DF,77d7c96f,True
+Mathys Tel,2025-2026,20,FRA,Tottenham,Premier League,31,1349.0,15.0,13,18,7,4.0,1.0,5.0,4.0,0.0,0.0,0.0,MFFW,829aa60c,True
+Jackson Tchatchoua,2025-2026,23,CMR,Wolves,Premier League,31,1845.0,20.5,19,12,6,0.0,1.0,1.0,0.0,0.0,0.0,0.0,MFDF,aeca7743,True
+Loum Tchaouna,2025-2026,21,FRA,Burnley,Premier League,29,1272.0,14.1,14,15,9,2.0,1.0,3.0,2.0,0.0,0.0,0.0,MFFW,a3c8b4d3,True
+Marcus Tavernier,2025-2026,26,ENG,Bournemouth,Premier League,34,2731.0,30.3,31,3,0,7.0,4.0,11.0,5.0,2.0,2.0,0.0,MF,5c0da4a4,True
+Charlie Tasker,2025-2026,19,ENG,Brighton,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,c155dd7d,False
+James Tarkowski,2025-2026,32,ENG,Everton,Premier League,37,3330.0,37.0,37,0,0,2.0,3.0,5.0,2.0,0.0,0.0,0.0,DF,15ea812b,True
+Ao Tanaka,2025-2026,26,JPN,Leeds United,Premier League,28,1315.0,14.6,14,14,9,2.0,0.0,2.0,2.0,0.0,0.0,0.0,MF,1d36d6b6,True
+Chemsdine Talbi,2025-2026,20,MAR,Sunderland,Premier League,28,1561.0,17.3,16,12,3,4.0,1.0,5.0,4.0,0.0,0.0,0.0,MFFW,47ce793b,True
+Kōta Takai,2025-2026,20,JPN,Tottenham,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,9f59ff55,False
+Jocelin Ta Bi,2025-2026,20,CIV,Sunderland,Premier League,1,38.0,0.4,1,0,4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,1f019509,True
+Dominik Szoboszlai,2025-2026,24,HUN,Liverpool,Premier League,36,3231.0,35.9,36,0,0,6.0,7.0,13.0,6.0,0.0,1.0,1.0,MFDF,934e1968,True
+Ethan Sutherland,2025-2026,19,SCO,Wolves,Premier League,0,0.0,0.0,0,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FW,a7abd792,False
+Crysencio Summerville,2025-2026,23,NED,West Ham,Premier League,31,2470.0,27.4,29,2,0,5.0,2.0,7.0,5.0,0.0,0.0,0.0,MFFW,df04eb4b,True
+Pascal Struijk,2025-2026,25,NED,Leeds United,Premier League,34,2936.0,32.6,33,1,2,0.0,1.0,1.0,0.0,0.0,0.0,0.0,DF,f4d296e4,True
+Jørgen Strand Larsen,2025-2026,25,NOR,2 Teams,Premier League,36,2307.0,25.6,26,10,0,4.0,1.0,5.0,3.0,1.0,2.0,1.0,FW,f553b2b3,True
+John Stones,2025-2026,31,ENG,Manchester City,Premier League,9,439.0,4.9,5,4,15,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,5eecec3d,True
+Charlie Stevens,2025-2026,18,WAL,Bournemouth,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,6c2a4c10,False
+Joshua Stephenson,2025-2026,,,Brentford,Premier League,0,0.0,0.0,0,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,c9c4c85d,False
+Jason Steele,2025-2026,34,ENG,Brighton,Premier League,0,0.0,0.0,0,0,38,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,28300a16,False
+Anton Stach,2025-2026,26,GER,Leeds United,Premier League,29,2370.0,26.3,28,1,1,5.0,3.0,8.0,5.0,0.0,0.0,0.0,MF,0f59a7bf,True
+Djed Spence,2025-2026,24,ENG,Tottenham,Premier League,30,2056.0,22.8,23,7,4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DFMF,9bc9a519,True
+Souza,2025-2026,19,BRA,Tottenham,Premier League,4,144.0,1.6,2,2,8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,10b0c6f4,True
+Tomáš Souček,2025-2026,30,CZE,West Ham,Premier League,35,2200.0,24.4,24,11,0,5.0,0.0,5.0,5.0,0.0,0.0,0.0,MF,6613c819,True
+Borna Sosa,2025-2026,27,CRO,Crystal Palace,Premier League,7,101.0,1.1,0,7,23,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DFMF,af0d79a9,True
+Oliver Sonne,2025-2026,24,PER,Burnley,Premier League,7,169.0,1.9,1,6,3,1.0,0.0,1.0,1.0,0.0,0.0,0.0,DF,b66b8d5e,True
+Manor Solomon,2025-2026,26,ISR,Tottenham,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FWMF,886f9aac,False
+Julio Soler,2025-2026,20,ARG,Bournemouth,Premier League,3,35.0,0.4,0,3,14,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,98c8559a,True
+Dominic Solanke,2025-2026,27,ENG,Tottenham,Premier League,15,1001.0,11.1,11,4,1,3.0,0.0,3.0,3.0,0.0,0.0,0.0,FW,e77dc3b2,True
+Emile Smith Rowe,2025-2026,25,ENG,Fulham,Premier League,37,1923.0,21.4,22,15,0,3.0,0.0,3.0,3.0,0.0,0.0,0.0,MF,17695062,True
+Adam Smith,2025-2026,34,ENG,Bournemouth,Premier League,22,1077.0,12.0,14,8,11,0.0,2.0,2.0,0.0,0.0,0.0,0.0,DF,20b104bc,True
+Gaga Slonina,2025-2026,21,USA,Chelsea,Premier League,0,0.0,0.0,0,0,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,c55a846e,False
+Jimmy Sinclair,2025-2026,18,ENG,Nottingham,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,7e118f84,False
+Xavi Simons,2025-2026,22,NED,Tottenham,Premier League,28,1755.0,19.5,19,9,0,2.0,5.0,7.0,2.0,0.0,0.0,0.0,MFFW,da4d670f,True
+Freddie Simmonds,2025-2026,17,ENG,Brighton,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,c1a271b9,False
+Eric da Silva Moreira,2025-2026,19,GER,Nottingham,Premier League,0,0.0,0.0,0,0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,0a4f579a,False
+Jota Silva,2025-2026,25,POR,Nottingham,Premier League,1,12.0,0.1,0,1,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FW,4d77e622,True
+Bernardo Silva,2025-2026,30,POR,Manchester City,Premier League,38,2872.0,31.9,34,4,0,2.0,4.0,6.0,2.0,0.0,0.0,0.0,MF,3eb22ec9,True
+Lamin Sillah,2025-2026,19,GAM,Nottingham,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FW,90587736,False
+Ollie Shield,2025-2026,18,ENG,Brentford,Premier League,0,0.0,0.0,0,0,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,16173169,False
+Luke Shaw,2025-2026,30,ENG,Manchester Utd,Premier League,38,3219.0,35.8,38,0,0,1.0,1.0,2.0,1.0,0.0,0.0,0.0,DF,9c94165b,True
+Teddy Sharman,2025-2026,22,ENG,Chelsea,Premier League,0,0.0,0.0,0,0,9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,7cd31238,False
+Leo Shahar,2025-2026,18,ENG,Newcastle,Premier League,0,0.0,0.0,0,0,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,5536f008,False
+Park Seungsoo,2025-2026,18,KOR,Newcastle,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,b6aabcf8,False
+Tommy Setford,2025-2026,19,ENG,Arsenal,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,d1a2e006,False
+Ryan Sessegnon,2025-2026,25,ENG,Fulham,Premier League,27,1823.0,20.3,20,7,1,3.0,1.0,4.0,3.0,0.0,0.0,0.0,DFMF,6aa3e78b,True
+Benjamin Šeško,2025-2026,22,SVN,Manchester Utd,Premier League,30,1643.0,18.3,17,13,1,11.0,1.0,12.0,11.0,0.0,0.0,0.0,FW,3260690c,True
+Marcos Senesi,2025-2026,28,ARG,Bournemouth,Premier League,37,3288.0,36.5,37,0,0,0.0,5.0,5.0,0.0,0.0,0.0,0.0,DF,35141f4c,True
+Antoine Semenyo,2025-2026,25,GHA,2 Teams,Premier League,37,3195.0,35.5,37,0,0,17.0,4.0,21.0,16.0,1.0,2.0,1.0,MF,efd2ec23,True
+Matz Sels,2025-2026,33,BEL,Nottingham,Premier League,31,2668.0,29.6,30,1,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,834b5c4c,True
+Jenson Seelt,2025-2026,22,NED,Sunderland,Premier League,2,134.0,1.5,1,1,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,ec75ee25,True
+Alex Scott,2025-2026,21,ENG,Bournemouth,Premier League,37,2849.0,31.7,34,3,0,3.0,1.0,4.0,3.0,0.0,0.0,0.0,MF,104d0bb8,True
+Fabian Schär,2025-2026,33,SUI,Newcastle,Premier League,16,1091.0,12.1,11,5,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,c8aa95da,True
+Kevin Schade,2025-2026,23,GER,Brentford,Premier League,35,2745.0,30.5,32,3,0,8.0,3.0,11.0,8.0,0.0,1.0,1.0,MFFW,52afb588,True
+Dane Scarlett,2025-2026,21,ENG,Tottenham,Premier League,2,9.0,0.1,0,2,9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FW,21945a9e,True
+Oliver Scarles,2025-2026,19,ENG,West Ham,Premier League,13,659.0,7.3,9,4,17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DFMF,242e5e6d,True
+Nicolò Savona,2025-2026,22,ITA,Nottingham,Premier League,14,1028.0,11.4,11,3,4,2.0,0.0,2.0,2.0,0.0,0.0,0.0,DF,e041497d,True
+Sávio,2025-2026,21,BRA,Manchester City,Premier League,24,833.0,9.3,7,17,3,1.0,1.0,2.0,1.0,0.0,0.0,0.0,MF,fe6e7156,True
+Mamadou Sarr,2025-2026,19,SEN,Chelsea,Premier League,3,102.0,1.1,1,2,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,61f80c89,True
+Ismaila Sarr,2025-2026,27,SEN,Crystal Palace,Premier League,28,2174.0,24.2,24,4,0,9.0,1.0,10.0,6.0,3.0,3.0,0.0,MF,bfdb33aa,True
+Andrey Santos,2025-2026,21,BRA,Chelsea,Premier League,27,1260.0,14.0,13,14,10,1.0,0.0,1.0,1.0,0.0,0.0,0.0,MF,dd745366,True
+Ibrahim Sangaré,2025-2026,27,CIV,Nottingham,Premier League,28,2075.0,23.1,25,3,3,2.0,2.0,4.0,2.0,0.0,0.0,0.0,MF,bced0375,True
+Jadon Sancho,2025-2026,25,ENG,Aston Villa,Premier League,23,876.0,9.7,9,14,6,0.0,2.0,2.0,0.0,0.0,0.0,0.0,MF,dbf053da,True
+Robert Sánchez,2025-2026,27,ESP,Chelsea,Premier League,35,3039.0,33.8,35,0,1,0.0,1.0,1.0,0.0,0.0,0.0,0.0,GK,6a713852,True
+Marli Salmon,2025-2026,15,ENG,Arsenal,Premier League,0,0.0,0.0,0,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,3dabb62e,False
+William Saliba,2025-2026,24,FRA,Arsenal,Premier League,31,2614.0,29.0,30,1,0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,DF,972aeb2a,True
+Mohamed Salah,2025-2026,33,EGY,Liverpool,Premier League,27,2146.0,23.8,23,4,2,7.0,7.0,14.0,6.0,1.0,1.0,0.0,MF,e342ad68,True
+Bukayo Saka,2025-2026,23,ENG,Arsenal,Premier League,31,2222.0,24.7,25,6,1,7.0,5.0,12.0,6.0,1.0,1.0,0.0,FWMF,bc7dc64d,True
+Noah Sadiki,2025-2026,20,COD,Sunderland,Premier League,33,2889.0,32.1,33,0,0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,MF,645481cc,True
+Dominic Sadi,2025-2026,21,ENG,Bournemouth,Premier League,0,0.0,0.0,0,0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,54778940,False
+José Sá,2025-2026,32,POR,Wolves,Premier League,23,2070.0,23.0,23,0,11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,903b6e8b,True
+Georginio Rutter,2025-2026,23,FRA,Brighton,Premier League,32,1786.0,19.8,20,12,4,3.0,3.0,6.0,3.0,0.0,0.0,0.0,MFFW,c64c01fc,True
+John Ruddy,2025-2026,38,ENG,Newcastle,Premier League,0,0.0,0.0,0,0,9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,da8b19e2,False
+James Rowswell,2025-2026,19,ENG,Tottenham,Premier League,1,1.0,0.0,0,1,6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,419147f7,True
+Triston Rowe,2025-2026,19,ENG,Aston Villa,Premier League,0,0.0,0.0,0,0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,3fcc22d5,False
+Leon Routh,2025-2026,17,ENG,Aston Villa,Premier League,0,0.0,0.0,0,0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,e2177db5,False
+Cristian Romero,2025-2026,27,ARG,Tottenham,Premier League,23,1868.0,20.8,22,1,0,4.0,1.0,5.0,4.0,0.0,0.0,0.0,DF,a3d94a58,True
+Merlin Röhl,2025-2026,23,GER,Everton,Premier League,16,682.0,7.6,6,10,11,1.0,0.0,1.0,1.0,0.0,0.0,0.0,MF,1f2c7b55,True
+Morgan Rogers,2025-2026,23,ENG,Aston Villa,Premier League,37,3280.0,36.4,37,0,0,10.0,6.0,16.0,10.0,0.0,0.0,0.0,MF,2e5915f1,True
+Mads Roerslev,2025-2026,26,DEN,Brentford,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DFMF,57c94db2,False
+Robin Roefs,2025-2026,22,NED,Sunderland,Premier League,35,3150.0,35.0,35,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,349fa918,True
+Guido Rodríguez,2025-2026,31,ARG,West Ham,Premier League,6,180.0,2.0,2,4,15,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,34e393f2,True
+Rodri,2025-2026,29,ESP,Manchester City,Premier League,21,1511.0,16.8,17,4,1,1.0,0.0,1.0,1.0,0.0,0.0,0.0,MF,6434f10d,True
+Joe Rodon,2025-2026,27,WAL,Leeds United,Premier League,35,2951.0,32.8,33,2,0,2.0,0.0,2.0,2.0,0.0,0.0,0.0,DF,8d62d31a,True
+Kaden Rodney,2025-2026,20,ENG,Crystal Palace,Premier League,1,4.0,0.0,0,1,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DFMF,49375cdd,True
+Antonee Robinson,2025-2026,27,USA,Fulham,Premier League,22,1492.0,16.6,17,5,5,1.0,0.0,1.0,0.0,1.0,1.0,0.0,DFMF,289601e6,True
+Andy Robertson,2025-2026,31,SCO,Liverpool,Premier League,24,1176.0,13.1,11,13,14,1.0,0.0,1.0,1.0,0.0,0.0,0.0,DF,2e4f5f03,True
+Patrick Roberts,2025-2026,28,ENG,Sunderland,Premier League,1,28.0,0.3,0,1,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FWMF,59d93937,True
+Connor Roberts,2025-2026,29,WAL,Burnley,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DFMF,24fae784,False
+Chris Rigg,2025-2026,18,ENG,Sunderland,Premier League,18,761.0,8.5,11,7,18,1.0,1.0,2.0,1.0,0.0,0.0,0.0,MF,35741fe2,True
+Seth Ridgeon,2025-2026,16,ENG,Fulham,Premier League,0,0.0,0.0,0,0,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,b12ba5d9,False
+Richarlison,2025-2026,28,BRA,Tottenham,Premier League,32,1964.0,21.8,20,12,1,11.0,4.0,15.0,11.0,0.0,0.0,0.0,FWMF,fa031b34,True
+Chris Richards,2025-2026,25,USA,Crystal Palace,Premier League,33,2827.0,31.4,31,2,1,1.0,0.0,1.0,1.0,0.0,0.0,0.0,DF,0a3d6d2b,True
+Declan Rice,2025-2026,26,ENG,Arsenal,Premier League,36,3094.0,34.4,35,1,1,4.0,5.0,9.0,4.0,0.0,0.0,0.0,MF,1c7012b8,True
+Chadi Riad,2025-2026,22,MAR,Crystal Palace,Premier League,9,552.0,6.1,6,3,8,0.0,1.0,1.0,0.0,0.0,0.0,0.0,DF,b3b9b8b8,True
+Tijjani Reijnders,2025-2026,27,NED,Manchester City,Premier League,28,1631.0,18.1,19,9,10,5.0,2.0,7.0,5.0,0.0,0.0,0.0,MF,afb61630,True
+Remy Rees-Dottin,2025-2026,19,ENG,Bournemouth,Premier League,0,0.0,0.0,0,0,7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FW,1db75ccb,False
+Harrison Reed,2025-2026,30,ENG,Fulham,Premier League,7,94.0,1.0,1,6,22,1.0,0.0,1.0,1.0,0.0,0.0,0.0,MF,803ae100,True
+Rayan,2025-2026,18,BRA,Bournemouth,Premier League,15,1111.0,12.3,13,2,0,5.0,2.0,7.0,5.0,0.0,0.0,0.0,MF,288647fc,True
+David Raya,2025-2026,29,ESP,Arsenal,Premier League,37,3330.0,37.0,37,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,98ea5115,True
+Luke Rawlings,2025-2026,17,ENG,Wolves,Premier League,0,0.0,0.0,0,0,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,ba8a2a36,False
+Jacob Ramsey,2025-2026,24,ENG,Newcastle,Premier League,28,1450.0,16.1,15,13,5,2.0,3.0,5.0,2.0,0.0,0.0,0.0,MF,1544f145,True
+Aaron Ramsey,2025-2026,22,ENG,Burnley,Premier League,0,0.0,0.0,0,0,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,e1618c22,False
+Aaron Ramsdale,2025-2026,27,ENG,Newcastle,Premier League,12,1004.0,11.2,11,1,26,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,466fb2c5,True
+Calvin Ramsay,2025-2026,22,SCO,Liverpool,Premier League,0,0.0,0.0,0,0,17,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,d720e834,False
+Largie Ramazani,2025-2026,24,BEL,Leeds United,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FWMF,cc9256ef,False
+Jesurun Rak Sakyi,2025-2026,22,GHA,Crystal Palace,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FWMF,45685411,False
+Sam Proctor,2025-2026,18,ENG,Aston Villa,Premier League,0,0.0,0.0,0,0,4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,b96cec48,False
+Freddie Potts,2025-2026,21,ENG,West Ham,Premier League,22,1171.0,13.0,12,10,11,0.0,1.0,1.0,0.0,0.0,0.0,0.0,MF,86bf27f0,True
+Pedro Porro,2025-2026,25,ESP,Tottenham,Premier League,34,2796.0,31.1,32,2,0,1.0,2.0,3.0,1.0,0.0,0.0,0.0,DF,27d0a506,True
+Nick Pope,2025-2026,33,ENG,Newcastle,Premier League,27,2416.0,26.8,27,0,6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,4b40d9ca,True
+Alfie Pond,2025-2026,21,ENG,Wolves,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,039c3d96,False
+Joël Piroe,2025-2026,25,SUR,Leeds United,Premier League,16,258.0,2.9,2,14,21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,FW,1f0072a6,True
+Yéremy Pino,2025-2026,22,ESP,Crystal Palace,Premier League,34,2080.0,23.1,26,8,2,2.0,2.0,4.0,2.0,0.0,0.0,0.0,MFFW,540ec57b,True
+Ethan Pinnock,2025-2026,32,JAM,Brentford,Premier League,4,318.0,3.5,4,0,32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,e541326e,True
+Oliver Pimlott,2025-2026,18,ENG,Burnley,Premier League,0,0.0,0.0,0,0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,b928f19e,False
+Jordan Pickford,2025-2026,31,ENG,Everton,Premier League,38,3420.0,38.0,38,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,4806ec67,True
+Đorđe Petrović,2025-2026,25,SRB,Bournemouth,Premier League,38,3420.0,38.0,38,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,0cf321c8,True
+Lucas Perri,2025-2026,27,BRA,Leeds United,Premier League,16,1440.0,16.0,16,0,18,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,5dbd461a,True
+Andreas Pereira,2025-2026,29,BRA,Fulham,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,6639e500,False
+Ármin Pécsi,2025-2026,20,HUN,Liverpool,Premier League,0,0.0,0.0,0,0,4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,46206cf7,False
+Myles Peart-Harris,2025-2026,22,ENG,Brentford,Premier League,1,1.0,0.0,0,1,4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,MF,ea1a5662,True
+Travis Patterson,2025-2026,19,ENG,Aston Villa,Premier League,0,0.0,0.0,0,0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,e0b5d31b,False
+Nathan Patterson,2025-2026,23,SCO,Everton,Premier League,7,241.0,2.7,3,4,21,0.0,0.0,0.0,0.0,0.0,0.0,0.0,DF,230f0471,True
+Anthony Patterson,2025-2026,25,ENG,Sunderland,Premier League,0,0.0,0.0,0,0,23,0.0,0.0,0.0,0.0,0.0,0.0,0.0,GK,b2470c6f,False
+Lucas Paquetá,2025-2026,27,BRA,West Ham,Premier League,18,1511.0,16.8,18,0,0,4.0,1.0,5.0,2.0,2.0,2.0,0.0,MFFW,9b6f7fd5,True
+Cole Palmer,2025-2026,23,ENG,Chelsea,Premier League,26,1955.0,21.7,24,2,1,10.0,1.0,11.0,5.0,5.0,6.0,1.0,MF,dc7f8a28,True
+João Palhinha,2025-2026,30,POR,Tottenham,Premier League,33,2198.0,24.4,23,10,2,5.0,2.0,7.0,5.0,0.0,0.0,0.0,MF,a78ff07f,True
+Pablo,2025-2026,21,BRA,West Ham,Premier League,14,823.0,9.1,10,4,1,0.0,1.0,1.0,0.0,0.0,0.0,0.0,MFFW,866ba412,True
+Martin Ødegaard,2025-2026,26,NOR,Arsenal,Premier League,24,1369.0,15.2,16,8,1,1.0,6.0,7.0,1.0,0.0,0.0,0.0,MF,79300479,True
